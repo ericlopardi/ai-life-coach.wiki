@@ -1,6 +1,3 @@
-
-# Spike: OpenAI API Evaluation
-
 ## Description
 
 Explore the OpenAI platform and determine which APIs are best suited for the AI Life Coach app (e.g., GPT-4 Chat Completions). Evaluate pricing, rate limits, and response formats. Identify how the API will be used to generate journaling prompts, affirmations, and mental health support content.
