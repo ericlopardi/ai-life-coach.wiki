@@ -1,27 +1,3 @@
-## Description
-
-Explore the OpenAI platform and determine which APIs are best suited for the AI Life Coach app (e.g., GPT-4 Chat Completions). Evaluate pricing, rate limits, and response formats. Identify how the API will be used to generate journaling prompts, affirmations, and mental health support content.
-
----
-
-## Acceptance Criteria
-
-- [x] OpenAI API key is registered and tested
-- [x] List of endpoints to use is documented
-- [x] Example prompts and responses are collected
-
----
-
-## API Key Setup
-
-- Registered at: [https://platform.openai.com/api-keys](https://platform.openai.com/api-keys)
-- Stored in backend `.env` file as:
-
-```env
-OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxxxxxxxxxx
-```
----
-
 ## Selected API: Chat Completions
 ### Why we chose this API:
 - Designed for conversational, context-aware responses
